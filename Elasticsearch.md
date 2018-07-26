@@ -1,3 +1,5 @@
+# **FIX ERROR 'Access-Control-Allow-Origin'**
+
 To use elastic search on client side we have to sent Ajax request to crossDomain request to elastic search URL.
 localhost:9200 for localhost.
 

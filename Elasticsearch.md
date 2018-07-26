@@ -10,9 +10,11 @@ To solve this we have to enable cors in elasticsearch.yml  .
 
 elasticsearch.yml  is in /config/elasticsearch.yml do following changes in this file.
 
-`http.cors.enabled : true`
-`http.cors.allow-origin : "*"`
-`http.cors.allow-methods : OPTIONS, HEAD, GET, POST, PUT, DELETE`
-`http.cors.allow-headers : X-Requested-With,X-Auth-Token,Content-Type, Content-Length`
+* `http.cors.enabled : true`
+* `http.cors.allow-origin : "*"`
+* `http.cors.allow-methods : OPTIONS, HEAD, GET, POST, PUT, DELETE`
+* `http.cors.allow-headers : X-Requested-With,X-Auth-Token,Content-Type, Content-Length`
+
 we can also use jsonp request method to ride over this error.To allow jsonp request to elasticsearch 
-`http.jsonp.enable: true`
+
+* `http.jsonp.enable: true`

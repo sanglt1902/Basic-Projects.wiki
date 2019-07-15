@@ -20,3 +20,9 @@ elasticsearch.yml  is in /config/elasticsearch.yml do following changes in this 
 we can also use jsonp request method to ride over this error.To allow jsonp request to elasticsearch 
 
 * `http.jsonp.enable: true`
+
+
+------------------------------------------------------------------------------------------------------------------
+* Giới hạn data mỗi query là 10000 [link](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-from-size.html)
+
+* `Size` trong câu query tính theo index (bắt đầu từ 0)

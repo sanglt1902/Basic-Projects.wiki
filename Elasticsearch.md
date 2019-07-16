@@ -26,3 +26,5 @@ we can also use jsonp request method to ride over this error.To allow jsonp requ
 * Giới hạn data mỗi query là 10000 [link](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-from-size.html)
 
 * `Size` trong câu query tính theo index (bắt đầu từ 0)
+
+* Custom request with aws [AWS-Sign](https://gist.github.com/parthdesai93/1bd3a25ad4cf788d49ce4a00a1bb3268)
